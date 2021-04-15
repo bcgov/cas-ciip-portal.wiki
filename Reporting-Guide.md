@@ -87,7 +87,7 @@ For more information please see the [CleanBC Industrial Incentive Program webpag
 
 There is a two step process for utilizing the CIIP Application at https://ciip.gov.bc.ca/. At the top of the page you will see two buttons:
 
- ![register-login][[images/register-login.png]]
+ ![register-login](images/register-login.png)
 
 1. **Register** - From the 'Register' button, fill in the required fields and be sure to create a password with a minimum length of 8 characters.
 2. **Log in** - From the 'Log in' button, enter your username and password. CAS users should use the IDIR to login.
