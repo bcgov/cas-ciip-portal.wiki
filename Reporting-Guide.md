@@ -1,4 +1,4 @@
-![cleanBC-logo](images/cleanbc-logo.png)
+![cleanBC-logo](https://github.com/bcgov/cas-ciip-portal/blob/develop/docs/images/cleanbc-logo.png)
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
