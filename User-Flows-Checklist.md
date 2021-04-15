@@ -2,14 +2,7 @@
 
 These can be used as a checklist for manual QA, or to help qualify the surface area that may be affected by proposed changes. See the linked documentation for more details about the views referenced.
 
-## [Industry User](./all-views-inventory.md#industry-user-role)
-
-### [Registration:](./all-views-inventory.md#registration)
-- [ ] Enter user profile information and submit
-
-### [User Profile:](./all-views-inventory.md#user-profile)
-- [ ] View user account details
-- [ ] Edit user account details
+## [Industry User](https://github.com/bcgov/cas-ciip-portal/blob/develop/docs/all-views-inventory.md#industry-user)
 
 ### [Viewing Operators on Dashboard:](./all-views-inventory.md#reporter-dashboard-reporter)
 - [ ] Request access to an operation
@@ -169,7 +162,6 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
    - Close
 
 
-
 ## [Administrator](./all-views-inventory.md#admin-1)
 
 ### [Viewing Admin Dashboard:](./all-views-inventory.md#admin-dashboard-admin)
@@ -284,6 +276,9 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
 - [ ] View user account details
 - [ ] Edit user account details
 
+### [Registration ](https://github.com/bcgov/cas-ciip-portal/blob/develop/docs/all-views-inventory.md#all-user-roles-logged-in-1)
+- [ ] View user account details
+- [ ] Edit user account details
 
 ## [Guest/Public](./all-views-inventory.md#guest-role)
 
