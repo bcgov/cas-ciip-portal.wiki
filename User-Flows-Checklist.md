@@ -1,1 +1,306 @@
-This page will include a checklist of User Flows for QA.
+# Supported User Flows
+
+These can be used as a checklist for manual QA, or to help qualify the surface area that may be affected by proposed changes. See the linked documentation for more details about the views referenced.
+
+## [Industry User](./all-views-inventory.md#industry-user-role)
+
+### [Registration:](./all-views-inventory.md#registration)
+- [ ] Enter user profile information and submit
+
+### [User Profile:](./all-views-inventory.md#user-profile)
+- [ ] View user account details
+- [ ] Edit user account details
+
+### [Viewing Operators on Dashboard:](./all-views-inventory.md#reporter-dashboard-reporter)
+- [ ] Request access to an operation
+  * view status of access request
+  * automated emails:
+    - received by CAS when access to an operation is requested
+    - received by reporter when access has been approved
+- [ ] "View Facilities" for an operation
+
+### [Viewing an Operator's Facilities:](./all-views-inventory.md#facilities)
+- [ ] Use call to action buttons to view or start a CIIP application for an individual facility and reporting year:
+  * Apply for CIIP for this facility
+  * Resume CIIP application
+  * View submitted application
+- [ ] Interacting with the list of facilities
+  * SearchTable shared component 
+  * sort list by column attributes
+  * search list by various factors (+ clear search/filter results):
+    - operator name
+    - facility name
+    - facility type
+    - BC GHG ID
+    - reporting period of last SWRS report
+    - application status
+    - application #(ID)
+  * select Reporting Year for which applications are listed
+  * navigate through multiple pages of facilities results (for operations with many facilities)
+
+### Starting a CIIP Application
+- [ ] Click “Apply for CIIP for this facility” on [facilities page](./all-views-inventory.md#facilities)
+  * [view warning dialog if proceeding before their SWRS report has been imported]
+    - Cancel
+    - Begin Application Anyway
+- [ ] View the [new application disclaimer interstitial page](./all-views-inventory.md#new-application-disclaimer)
+  * Consent and Continue
+    - automated email received by reporter
+
+
+### Completing the [CIIP Application](./all-views-inventory.md#application) (multi-page form)
+- [ ] Administration tab:
+  * typing results in feedback (top right of form) that input has been saved / is saving
+  * input validation with relevant error messages shown on clicking "Save and Continue"
+  * fields may vary in their specific validation constraints
+- [ ] Validation errors halt the "Save and Continue" navigation to the next form tab
+- [ ] Validation errors **do not** halt navigation directly to next form tab at the top
+- [ ] Any form tab: "Report a Problem" opens a textarea for notes which can be saved and edited
+  * text shows up under the "comments" fields in the application summary (for everyone who views the application)
+- [ ] Emission tab:
+  * one "Report a Problem" widget per fuel/product
+  * typing in the "Tonnes" input populates the "Tonnes (CO2e)" column on right based on the multiplier
+  * "Hide/Show gases with no reported emissions" collapses/expands the data inputs for those fields
+- [ ] Fuel tab:
+  * one "Report a Problem" feature per fuel/product
+  * search or scroll dropdown to select Fuel Name
+- [ ] Production tab: 
+  * selecting a product or service 
+  * products that have been added may be removed
+  * search or scroll dropdown to select Product or Service
+- [ ] Summary tab:
+  * if validation errors still present, "Override and Justify" interface is presented
+    - submission for certification is blocked until either a justification is completed, or error fixed
+    - click to expand textarea, type explanation, and Save/Edit/Delete
+  * shows all data entered in each form tab, under headings
+  * form sections/headings are collapsible
+  * includes text entered under "Report a Problem" as "comments" for each section/emission/fuel
+  * has section at bottom of page that prompts next steps for the application submission
+    - "Before you submit" disclaimer
+    - Submit button
+      * automated emails upon submission:
+        - received by reporter, confirming submission
+        - received by admins, notifying of new submission
+
+
+
+## [Analyst](./all-views-inventory.md#analyst-role)
+
+### [Viewing Analyst Dashboard:](./all-views-inventory.md#analyst-dashboard-analyst)
+- Program Administration
+  * Submitted applications
+  * Data Insights (Metabase)
+- Reporting operations
+  * Access Requests
+  * Operators
+  * Facilities
+- [ ] Click on Report a problem    - Opens email to ggircs@gov.bc.ca
+- [ ] Click “Help” button
+  * opens a bubble with options:
+    - email ggircs@gov.bc.ca
+    - view help documentation
+
+### [Viewing list of Submitted applications](./all-views-inventory.md#applications-admin-page-analystapplications)
+- [ ] Click “Program Administration > Submitted Applications” on the dash
+- [ ] Interacting with the list of applications
+  * sort list by column attributes
+  * search list by various factors (+ clear search/filter results):
+    - application ID
+    - operator name
+    - facility name
+    - reporting year
+    - submission date
+    - status
+  * navigate through multiple pages of applications results
+
+### [Reviewing Submitted applications](./all-views-inventory.md#application-review-page-analystapplication-review)
+- [ ] Use button to view an individual CIIP application:
+  * View application
+
+### [Reviewing Access Requests](./all-views-inventory.md#organisation-access-requests-page-analystorganisation-requests)
+- [ ] Click “Reporting Operations > Access Requests” on the dash
+- [ ] Interacting with the list of access requests
+  * sort list by column attributes
+  * search list by various factors (+ clear search/filter results):
+    - user ID
+    - first name
+    - last name
+    - email
+    - operator
+    - status
+- [ ]  View organisation access requests
+  * automated emails:
+    - received by reporter when access has been approved
+  * Pending status will show approve and reject buttons
+  * Approved status will show a Reject button 
+  * Rejected status will show a Reset button
+  
+### [Adding an operator](./all-views-inventory.md#add-organisation-page-analystadd-organisation)
+- [ ] Click “Reporting Operations > Operators” on the dash
+- [ ] Search for an operator:
+  * Click “Find Operator” and search or scroll dropdown to select operator
+  * view operator information table
+    - operator name
+    - trade name
+    - CRA business number
+    - SWRS Report ID
+- [ ] Add operator
+  * Click “Add operator”
+   - Enter operator information 
+   - all fields should be required for submission
+   - Save
+   - Close
+
+### [Adding a facility](./all-views-inventory.md#add-facility-page-analystadd-facility)
+- [ ] Click “Reporting Operations > Facilities” on the dash
+- [ ] Search for a facility:
+  * Click “Find Facility” and search or scroll dropdown to select facility
+  * view facility information table
+    - operator name
+    - facility name
+    - facility type
+    - BCGHG ID
+    - SWRS Report ID
+- [ ] Add a new facility
+  * Click “Add a new facility”
+   - Enter facility information 
+   - all fields should be required for submission
+   - Save
+   - Close
+
+
+
+## [Administrator](./all-views-inventory.md#admin-1)
+
+### [Viewing Admin Dashboard:](./all-views-inventory.md#admin-dashboard-admin)
+- Program Administration
+  * Review Submitted applications
+  * Review Data Insights (Metabase)
+  * **Products and Benchmarks**
+  * **Reporting Periods**- Reporting operations
+  * Manage Access Requests
+  * Manage Operators
+  * Manage Facilities
+- **Form Configuration**
+ * **NAICS Codes**
+ * **Allowable Products**
+- **Users**
+ * **View all users**
+- [ ] Report a problem
+    - Opens email to ggircs@gov.bc.ca
+
+Complete all of the user flows listed for Analysts [include a link to that doc section], plus the following:
+### [Managing Products and Benchmarks](./all-views-inventory.md#products-and-benchmarks-admin-page-adminproducts-benchmarks)
+- [ ] Click “Program Administration > Products and Benchmarks” on the dash
+- [ ] Interacting with the list of products and benchmarks
+  * sort list by column attributes
+  * search list by various factors (+ clear search/filter results):
+    - product
+    - settings
+    - modified (d/m/y)
+    - benchmark
+    - eligibility threshold
+    - allocation of emissions
+    - CIIP benchmarked
+    - status
+  * navigate through multiple pages of products results
+- [ ] Adding a new product
+ * Use New Product button
+    - Enter basic information
+      * Radio buttons automatically on "yes" under Basic information
+      * Radio buttons automatically on "no" under Additions to facility emissions
+      * Radio buttons automatically on "no" under Subtractions from facility emissions section
+      * input validation with relevant error messages shown on clicking "Add Product"
+        - "Please fill out this field"
+      * Once published the fields should not be editable
+      * If still in draft the fields should still be editable
+
+- [ ] Managing product settings
+  * Click Settings dropdown for a product (gear icon)
+    - Product details
+      * When selected, modal window with Product information appears
+      * Fields cannot be edited if published
+      * If still in draft the fields should still be editable
+      * Archive product
+      * Once archived the fields should not be editable nor can this action be reversed
+    - Benchmark
+      * When selected, modal window with Benchmark information appears
+      * Fields can be edited
+      * Past benchmarks table. Blank if there aren't any past benchmarks
+      * Save button to save edits and/or close window
+    - Linked products
+      * When selected, modal window with Product associations appears
+        - type or search for product to link
+        - click “+ Link Product” to add it as a product association. This linkage should be immediately saved.
+        - Product will be added to table below
+        - click “-” button to remove association
+        - Close button to close window
+       * After linking products, a reporter should see product associations enforced
+         - “Resume application > Production tab”
+         - Select product with associations
+         - yellow message will appear indicating required products to add
+         - yellow messages should disappear once required products are added  
+
+### [Reporting Periods](./all-views-inventory.md#reporting-periods-admin-page-adminreporting-years)
+- [ ] Click “Program Administration > Reporting Periods” on the dash
+- [ ] Interacting with the list of Reporting periods
+  * Edit button to edit the reporting period
+    - All fields should be required
+    - Save reporting year button will save and close the window
+- [ ] Adding a new reporting year
+ * Use New reporting year button
+    - All fields should be required
+    - Save reporting year button will save and close the window
+
+### Adding a NAICS Code
+- [ ] Click “Form Configuration > NAICS Codes” on the dash
+- [ ] Click “New NAICS Code"
+  * all fields except Sector should be required
+  * input validation with relevant error messages shown on clicking "Submit"
+  * 'x' to close window
+ - [ ] Click “Delete” for one of the NAICS codes
+  * modal dialog should appear, showing the specific NAICS code to delete
+  * Confirm delete
+  * Cancel
+
+
+### Adding Allowable Products by Industry (NAICS)
+- [ ] Click “Form Configuration > Allowed Products” on the dash
+- [ ] Select Industry NAICS code in left sidebar
+  * search or scroll dropdown to select Product
+  * select "add as mandatory" will add Product to table with "yes" under "Mandatory" column
+  * select "add as optional" will add Product to table with "no" under "Mandatory" column
+  * "delete" button will have a warning modal showing the specific NAICS code to delete
+  * Confirm Delete
+  * Cancel
+- [ ] Select another NAICS code in left sidebar
+  * should populate new allowable product details on the right
+- [ ] "Manage Industry (NAICS) Codes" link navigates to list of NAICS codes
+- [ ] "Manage Products" link navigates to the Manage Products and Benchmarks page
+
+## [All user roles](./all-views-inventory.md#all-user-roles-logged-in-1)
+
+### [User Profile:](./all-views-inventory.md#user-profile)
+- [ ] View user account details
+- [ ] Edit user account details
+
+
+## [Guest/Public](./all-views-inventory.md#guest-role)
+
+### [Visiting Public Pages, including homepage:](./all-views-inventory.md#guest-role)
+- [ ] View static content 
+  * homepage
+  * every view listed directly under `pages/` and `pages/resources`; or see [docs](./all-views-inventory.md#guest-role) to discover.
+- [ ] Register or Sign in
+  * automated email received by reporter on signup
+- [ ] Log in as an analyst/admin
+  * Log in using IDIR
+  * analyst access granted in Keycloak by admin
+- [ ] Log in as a reporter
+  * Log in with username and password
+
+
+### [Registration:](./all-views-inventory.md#registration)
+- [ ] Enter user profile information and submit
+
+
