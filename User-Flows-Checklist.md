@@ -4,7 +4,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
 
 ## [Industry User](https://github.com/bcgov/cas-ciip-portal/blob/develop/docs/all-views-inventory.md#industry-user)
 
-### [Viewing Operators on Dashboard:](./all-views-inventory.md#reporter-dashboard-reporter)
+### [Viewing Operators on Dashboard:](https://github.com/bcgov/cas-ciip-portal/blob/develop/docs/all-views-inventory.md#reporter-dashboard-reporter)
 - [ ] Request access to an operation
   * view status of access request
   * automated emails:
