@@ -174,10 +174,10 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * Manage Operators
   * Manage Facilities
 - **Form Configuration**
- * **NAICS Codes**
- * **Allowable Products**
+  * **NAICS Codes**
+  * **Allowable Products**
 - **Users**
- * **View all users**
+  * **View all users**
 - [ ] Report a problem
     - Opens email to ggircs@gov.bc.ca
 
@@ -207,7 +207,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
       * Once published the fields should not be editable
       * If still in draft the fields should still be editable
 
-- [ ] Managing product settings
+- [ ] Managing product details
   * Click Settings dropdown for a product (gear icon)
     - Product details
       * When selected, modal window with Product information appears
