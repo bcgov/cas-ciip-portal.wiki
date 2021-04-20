@@ -48,7 +48,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * fields may vary in their specific validation constraints
 - [ ] Validation errors halt the "Save and Continue" navigation to the next form tab
 - [ ] Validation errors **do not** halt navigation directly to next form tab at the top
-- [ ] Any form tab: "Report a Problem" opens a textarea for notes which can be saved and edited
+- [ ] Any form tab: "Add a comment" opens a textarea for notes which can be saved and edited
   * text shows up under the "comments" fields in the application summary (for everyone who views the application)
 - [ ] Emission tab:
   * one "Report a Problem" widget per fuel/product
@@ -61,13 +61,15 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * selecting a product or service 
   * products that have been added may be removed
   * search or scroll dropdown to select Product or Service
+  * products are listed alphabetically
+  * only products associated with selected NAICS code are shown
 - [ ] Summary tab:
   * if validation errors still present, "Override and Justify" interface is presented
     - submission for certification is blocked until either a justification is completed, or error fixed
     - click to expand textarea, type explanation, and Save/Edit/Delete
   * shows all data entered in each form tab, under headings
   * form sections/headings are collapsible
-  * includes text entered under "Report a Problem" as "comments" for each section/emission/fuel
+  * includes text entered under "Add a comment" as "comments" for each section/emission/fuel
   * has section at bottom of page that prompts next steps for the application submission
     - "Before you submit" disclaimer
     - Submit button
@@ -269,6 +271,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
   * should populate new allowable product details on the right
 - [ ] "Manage Industry (NAICS) Codes" link navigates to list of NAICS codes
 - [ ] "Manage Products" link navigates to the Manage Products and Benchmarks page
+- [ ] Resuming an application as a reporter shows the product/NAICS configuration as [per these points](here)
 
 ## [All user roles](./all-views-inventory.md#all-user-roles-logged-in-1)
 
