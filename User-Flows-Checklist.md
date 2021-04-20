@@ -271,7 +271,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
   * should populate new allowable product details on the right
 - [ ] "Manage Industry (NAICS) Codes" link navigates to list of NAICS codes
 - [ ] "Manage Products" link navigates to the Manage Products and Benchmarks page
-- [ ] Resuming an application as a reporter shows the product/NAICS configuration as [per these points](here)
+- [ ] Resuming an application as a reporter shows the product/NAICS configuration as [per these points](#completing-the-ciip-application-multi-page-form)
 
 ## [All user roles](./all-views-inventory.md#all-user-roles-logged-in-1)
 
