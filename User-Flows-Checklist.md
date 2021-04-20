@@ -89,7 +89,8 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * Access Requests
   * Operators
   * Facilities
-- [ ] Click on Report a problem    - Opens email to ggircs@gov.bc.ca
+- [ ] Click on Report a problem    
+- Opens email to ggircs@gov.bc.ca
 - [ ] Click “Help” button
   * opens a bubble with options:
     - email ggircs@gov.bc.ca
@@ -171,7 +172,8 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * Review Submitted applications
   * Review Data Insights (Metabase)
   * **Products and Benchmarks**
-  * **Reporting Periods**- Reporting operations
+  * **Reporting Periods**
+- Reporting operations
   * Manage Access Requests
   * Manage Operators
   * Manage Facilities
