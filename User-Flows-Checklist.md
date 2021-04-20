@@ -113,7 +113,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
 - [ ] Use button to view an individual CIIP application:
   * View application
 
-### [Reviewing Access Requests](./all-views-inventory.md#organisation-access-requests-page-analystorganisation-requests)
+### [Reviewing Access Requests](/all-views-inventory#organisation-access-requests-page-analystorganisation-requests)
 - [ ] Click “Reporting Operations > Access Requests” on the dash
 - [ ] Interacting with the list of access requests
   * sort list by column attributes
@@ -124,7 +124,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
     - email
     - operator
     - status
-- [ ]  View organisation access requests
+- [ ]  View operator access requests
   * automated emails:
     - received by reporter when access has been approved
   * Pending status will show approve and reject buttons
