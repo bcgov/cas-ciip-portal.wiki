@@ -2,9 +2,9 @@
 
 These can be used as a checklist for manual QA, or to help qualify the surface area that may be affected by proposed changes. See the linked documentation for more details about the views referenced.
 
-## [Industry User](https://github.com/bcgov/cas-ciip-portal/blob/develop/docs/all-views-inventory.md#industry-user)
+## [Industry User](https://github.com/bcgov/cas-ciip-portal/wiki/all-views-inventory#industry-user)
 
-### [Viewing Operators on Dashboard:](https://github.com/bcgov/cas-ciip-portal/blob/develop/docs/all-views-inventory.md#reporter-dashboard-reporter)
+### [Viewing Operators on Dashboard:](https://github.com/bcgov/cas-ciip-portal/wiki/all-views-inventory#reporter-dash)
 - [ ] Request access to an operation
   * view status of access request
   * automated emails:
@@ -12,7 +12,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
     - received by reporter when access has been approved
 - [ ] "View Facilities" for an operation
 
-### [Viewing an Operator's Facilities:](./all-views-inventory.md#facilities)
+### [Viewing an Operator's Facilities:](https://github.com/bcgov/cas-ciip-portal/wiki/all-views-inventory#facilities)
 - [ ] Use call to action buttons to view or start a CIIP application for an individual facility and reporting year:
   * Apply for CIIP for this facility
   * Resume CIIP application
