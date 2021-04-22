@@ -77,7 +77,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
         - received by reporter, confirming submission
         - received by admins, notifying of new submission
 
-#### Expected Configuration-based Effects of Admin Product Details Settings
+#### Expected Effects Based on Admin Configuration of Product Details Settings
 - Allocation of emissions is required: 
   * if "yes", the reporter will see an input where they have to type the allocated emissions in tCO2e
   * if "no", the reporter will not see that input, and the Additions/Subtractions to/from facility emissions will be used to calculate the incentive. This setting is only supported if the reporter reports one CIIP (benchmarked) product
