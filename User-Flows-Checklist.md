@@ -77,7 +77,24 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
         - received by reporter, confirming submission
         - received by admins, notifying of new submission
 
-
+#### Expected Configuration-based Effects of Admin Product Details Settings
+- Allocation of emissions is required: 
+  * if "yes", the reporter will see an input where they have to type the allocated emissions in tCO2e
+  * if "no", the reporter will not see that input, and the Additions/Subtractions to/from facility emissions will be used to calculate the incentive. This setting is only supported if the reporter reports one CIIP (benchmarked) product
+- CIIP (benchmarked) product: if "yes", the product will appear in the incentive table when reviewing a submitted application, otherwise it will not
+- Production amount needs to be reported: this setting should be "yes" for any CIIP product. If set to "no", the reporter will not see any input to enter a production amount.
+- _[Purchased electricity | Purchased heat | Emissions from EIOs]_ is added to facility emissions:
+  * if set to "yes":
+    - if this product is reported in a CIIP application, but _[Purchased electricity | Purchased heat | Emissions from EIOs]_ is not, a warning will be displayed in the Production and Summary tabs to the reporter
+    - **if this product does not require allocation of emissions**, the app will add the reported _[Purchased electricity | Purchased heat | Emissions from EIOs]_ CO2e to the facility emissions prior to calculating the product's Emission Intensity
+  * if set to "no":
+    - the reporter may report _[Purchased electricity | Purchased heat | Emissions from EIOs]_ or not without any impact on warning messages or incentive calculations
+- _[Generated electricity | Sold electricity | Generated heat | Sold heat]_ is subtracted from facility emissions:
+  * if set to "yes":
+    - if this product is reported in a CIIP application, but _[Generated electricity | Sold electricity | Generated heat | Sold heat]_ is not, a warning will be displayed in the Production and Summary tabs to the reporter
+    - **if this product does not require allocation of emissions**, the app will subtract the reported _[Generated electricity | Sold electricity | Generated heat | Sold heat]_ CO2e from the facility emissions prior to calculating the product's Emission Intensity
+  * if set to "no":
+    - the reporter may report _[Generated electricity | Sold electricity | Generated heat | Sold heat]_ or not without any impact on warning messages or incentive calculations
 
 ## [Analyst](./all-views-inventory.md#analyst-role)
 
@@ -210,25 +227,6 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
         - "Please fill out this field"
       * Once published the fields should not be editable
       * If still in draft the fields should still be editable
-
-- [ ] Effects of product details settings
-  * Allocation of emissions is required: 
-    - if "yes", the reporter will see an input where they have to type the allocated emissions in tCO2e
-    - if "no", the reporter will not see that input, and the Additions/Subtractions to/from facility emissions will be used to calculate the incentive. This setting is only supported if the reporter reports one CIIP (benchmarked) product
-  * CIIP (benchmarked) product: if "yes", the product will appear in the incentive table when reviewing a submitted application, otherwise it will not
-  * Production amount needs to be reported: this setting should be "yes" for any CIIP product. If set to "no", the reporter will not see any input to enter a production amount.
-  * _[Purchased electricity | Purchased heat | Emissions from EIOs]_ is added to facility emissions:
-    - if set to "yes":
-      * if this product is reported in a CIIP application, but _[Purchased electricity | Purchased heat | Emissions from EIOs]_ is not, a warning will be displayed in the Production and Summary tabs to the reporter
-      * **if this product does not require allocation of emissions**, the app will add the reported _[Purchased electricity | Purchased heat | Emissions from EIOs]_ CO2e to the facility emissions prior to calculating the product's Emission Intensity
-   - if set to "no":
-      * the reporter may report _[Purchased electricity | Purchased heat | Emissions from EIOs]_ or not without any impact on warning messages or incentive calculations
-  * _[Generated electricity | Sold electricity | Generated heat | Sold heat]_ is subtracted from facility emissions:
-    - if set to "yes":
-      * if this product is reported in a CIIP application, but _[Generated electricity | Sold electricity | Generated heat | Sold heat]_ is not, a warning will be displayed in the Production and Summary tabs to the reporter
-      * **if this product does not require allocation of emissions**, the app will subtract the reported _[Generated electricity | Sold electricity | Generated heat | Sold heat]_ CO2e from the facility emissions prior to calculating the product's Emission Intensity
-   - if set to "no":
-      * the reporter may report _[Generated electricity | Sold electricity | Generated heat | Sold heat]_ or not without any impact on warning messages or incentive calculations
 
 - [ ] Managing product details
   * Click Settings dropdown for a product (gear icon)
