@@ -229,7 +229,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
       * Once published the fields should not be editable
       * If still in draft the fields should still be editable
 
-- [ ] Managing product details\*
+- [ ] Managing product details\* <br/>
 **Changing these settings changes how validation of the reporter-facing application form works.**
   * Click Settings dropdown for a product (gear icon)
     - Product details
