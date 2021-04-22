@@ -229,8 +229,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
       * Once published the fields should not be editable
       * If still in draft the fields should still be editable
 
-- [ ] Managing product details\* <br/>
-**Changing these settings changes how validation of the reporter-facing application form works.**
+- [ ] Managing product details\* **(note: changing these settings changes how validation of the reporter-facing application form works)**
   * Click Settings dropdown for a product (gear icon)
     - Product details
       * When selected, modal window with Product information appears
@@ -238,7 +237,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
       * If still in draft the fields should still be editable
       * Archive product
       * Once archived the fields should not be editable nor can this action be reversed
-      * [Expected effects in the reporter application form of these settings](#effects-of-product-settings-config)
+      * Verify [expected effects in the reporter application form of these settings](#effects-of-product-settings-config)
     - Benchmark
       * When selected, modal window with Benchmark information appears
       * Fields can be edited
