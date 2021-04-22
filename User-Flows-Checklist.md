@@ -77,6 +77,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
         - received by reporter, confirming submission
         - received by admins, notifying of new submission
 
+<a id="effects-of-product-settings-config"></a>
 #### Expected Effects Based on Admin Configuration of Product Details Settings
 - Allocation of emissions is required: 
   * if "yes", the reporter will see an input where they have to type the allocated emissions in tCO2e
@@ -228,7 +229,8 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
       * Once published the fields should not be editable
       * If still in draft the fields should still be editable
 
-- [ ] Managing product details
+- [ ] Managing product details\*
+\* Changing these settings affect the conditional validation of the reporter-facing application form.
   * Click Settings dropdown for a product (gear icon)
     - Product details
       * When selected, modal window with Product information appears
@@ -236,6 +238,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
       * If still in draft the fields should still be editable
       * Archive product
       * Once archived the fields should not be editable nor can this action be reversed
+      * [Expected effects in the reporter application form of these settings](#effects-of-product-settings-config)
     - Benchmark
       * When selected, modal window with Benchmark information appears
       * Fields can be edited
