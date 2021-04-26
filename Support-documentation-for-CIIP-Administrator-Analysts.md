@@ -22,9 +22,8 @@ To grant or revoke access to an IDIR user, a Keycloak Realm administrator must f
 
 #### Problem Reporting
 
-On the application tabs, Administration Data, Emission, Fuel, and Production follow the link 'Add a comment' to report a problem to the development team.
-
 ![add-a-comment](https://user-images.githubusercontent.com/18739261/116136160-cd973780-a686-11eb-8421-5400176cad78.png)
+On the application tabs, Administration Data, Emission, Fuel, and Production follow the link 'Add a comment' to report a problem to the development team.
 
 #### Program and Data Management
 
