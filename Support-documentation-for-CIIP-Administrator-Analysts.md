@@ -20,7 +20,7 @@ You can view all user information here including their name, occupation, and con
 
 To grant or revoke access to an IDIR user, a Keycloak Realm administrator must first log in to the Keycloak administration console to make those adjustments.
 
-#### Problem Reporting
+#### Add a Comment
 
 ![add-a-comment](https://user-images.githubusercontent.com/18739261/116136160-cd973780-a686-11eb-8421-5400176cad78.png)
 
