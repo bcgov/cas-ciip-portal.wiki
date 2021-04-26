@@ -2,7 +2,7 @@
 
 The Dashboard is a central overview page giving access to all the main tools the business will need to manage their application details. (Note: Depending on your permission level, some of the tools may or may not be visible.)
 
-<img alt="Administrator Dashboard" src="images/dashboard.png" width=650/>
+<img alt="Administrator Dashboard" src="https://user-images.githubusercontent.com/18739261/116160261-9173cf00-a6a6-11eb-8322-5693a07e517b.jpg" width=650/>
 
 #### Program Administration
 
