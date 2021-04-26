@@ -32,7 +32,7 @@ On the application tabs, Administration Data, Emission, Fuel, and Production the
 
 ![report-a-problem](https://user-images.githubusercontent.com/18739261/116158209-1a890700-a6a3-11eb-8f3f-a305aa83945b.jpg)
 
-At the bottom right of each screen, there is a pop-out menu for reporting a problem to the development team by emailing GGIRCS@gov.bc.ca or consult documentation for using the application.
+At the bottom right of each screen, there is a pop-out menu for either reporting a problem to the development team by emailing GGIRCS@gov.bc.ca or where you can consult documentation for using the application.
 
 #### Program and Data Management
 
