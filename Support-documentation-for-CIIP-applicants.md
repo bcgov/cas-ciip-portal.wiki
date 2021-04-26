@@ -3,13 +3,13 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-# CleanBC Industrial Incentive Program (CIIP) Reporting - <br />Basic Information
+# CleanBC Industrial Incentive Program (CIIP) - Information for applicants
 
-This document is for users of the [CIIP Reporting Application Portal](https://ciip.gov.bc.ca/ ) and summarizes information from a number of sources including:
+This document is for users of the [CIIP Reporting Application](https://ciip.gov.bc.ca/ ) and summarizes information from a number of sources including:
 
 - [CleanBC Industrial Incentive Program webpage](https://www2.gov.bc.ca/gov/content?id=6F748A4DD83447C59B8B9361882FF9A3) (includes webinar slides, product-specific benchmarks and thresholds, and sector eligibility).
 - [BC Government's Reporting Industrial Greenhouse Gas Emissions webpage](https://www2.gov.bc.ca/gov/content/environment/climate-change/industry/reporting) (includes important dates, links to related information).
-- [BC Greenhouse Gas Industrial Reporting and Control Act, [Sbc 2014] Chapter 29](https://www.bclaws.ca/civix/document/id/complete/statreg/14029_01) (includes definitions, compliance obligations, etc).
+- [BC Greenhouse Gas Industrial Reporting and Control Act](https://www.bclaws.ca/civix/document/id/complete/statreg/14029_01) (includes definitions, compliance obligations, etc).
 
 
 
@@ -35,7 +35,7 @@ The CleanBC Industrial Incentive Program application must be submitted by the **
 
 ## How to Apply to CIIP
 
-Before applying, you must submit your GHG emission report through the [Single Window Reporting System](https://ec.ss.ec.gc.ca/en/cs). After that you can submit your CIIP application through the [online CIIP application portal](https://ciip.gov.bc.ca/). Key dates for these steps are listed on the [portal's homepage](https://ciip.gov.bc.ca/).
+Before applying, you must submit your GHG emission report through the [Single Window Reporting System](https://ec.ss.ec.gc.ca/en/cs). After that you can submit your CIIP application through the [online CIIP application](https://ciip.gov.bc.ca/). Key dates for these steps are listed on the [homepage](https://ciip.gov.bc.ca/).
 
 For additional guidance materials on quantifying facility emissions and production volumes, or for other application requirements, please email [GHGregulator@gov.bc.ca](mailto:GHGregulator@gov.bc.ca).
 
@@ -57,19 +57,10 @@ For additional guidance materials on quantifying facility emissions and producti
      1. an individual who has been authorized in writing by all the operators to act as the operation representative, or
      2. if subparagraph (i) does not apply, an individual who has been authorized in writing to act as the operation representative by the operator.
 
-### The Certifying Official:
 
-- **Has permissions to:** Certify an application.
-- **Is defined as:**
-  1. the person who approves this application on behalf of the Operator. The Certifying Official warrants and represents that the Certifying Official has the authority to, on behalf of the Operator, enter into the following terms and provide the following consents and certifications for the CIIP.
+# The CIIP Application
 
-
-
-
-
-# The CIIP Application Portal
-
-As of July 16, 2020, the CIIP Reporting Application Portal is available at https://ciip.gov.bc.ca/
+As of July 16, 2020, the CIIP Reporting Application is available at https://ciip.gov.bc.ca/
 
 While you are in the system, it will save your live (as you type) form data continually, facilitating the ability to move freely around the form tabs as needed without losing entered data. After a period of inactivity, the system will log you out for security purposes.
 
@@ -77,7 +68,7 @@ While you are in the system, it will save your live (as you type) form data cont
 
 ### How to Register
 
-Before you can apply for the CIIP on behalf of an eligible operation, you must [register with the Ministry of Environment and Climate Change Strategy](https://ciip.gov.bc.ca/register).
+Before you can apply for the CIIP on behalf of an eligible operation, you must [register as a user in the web-application](https://ciip.gov.bc.ca/register).
 
 For more information please see the [CleanBC Industrial Incentive Program webpage](https://www2.gov.bc.ca/gov/content?id=6F748A4DD83447C59B8B9361882FF9A3).
 
