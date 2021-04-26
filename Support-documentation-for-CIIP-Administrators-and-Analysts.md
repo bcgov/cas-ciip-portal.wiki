@@ -44,21 +44,17 @@ A visual data table of metrics provided by [Metabase](https://www.metabase.com/)
 
 ##### Products
 
-Access, create and edit each product for your facilities from this area. On the product table, the box icon at the far right is for editing or viewing products, with a greyed out icon indicating that the product is already approved (and therefore uneditable).
+Access, create and edit each product for your facilities from this area. On the product table, clicking the dial icon under the Settings column gives access for viewing and editing products (plus other actions listed below).
 
-![product-editing](images/product-editing.png)
+![product-link-benchmark-editing](https://user-images.githubusercontent.com/18739261/116159373-f8908400-a6a4-11eb-9fbd-a81b80fadd5d.jpg)
 
 ##### Benchmarks
 
-Greenhouse gas (GHG) emissions benchmarks include items such as the start end end reporting years, eligibility thresholds and the incentive multipliers needed to calculate emissions accurately. On the product table, the benchmarks are identified by the dial icon.
-
-![benchmark-editing](images/benchmark-editing.png)
+Greenhouse gas (GHG) emissions benchmarks include items such as the start end end reporting years, eligibility thresholds and the incentive multipliers needed to calculate emissions accurately. On the product table, the benchmarks are accessible via the dial icon under the Settings column as shown above. 
 
 ##### Product Association Linking
 
-The use of a product may invariably involve the use of another product. In order to report on the emissions of these, it is advisable to link them to ensure related items are fully accountable. Further instructions for how to create or edit these associations is displayed on the pop-up page 'Product Associations', found by clicking the icon illustrated below.
-
-![product-association-link](images/product-association-link.png)
+The use of a product may invariably involve the use of another product. In order to report on the emissions of these, it is advisable to link them to ensure related items are fully accountable. Further instructions for how to create or edit these associations are displayed on the pop-up page 'Product Associations', found by clicking the link as illustrated above.
 
 ##### Reporting Periods
 
