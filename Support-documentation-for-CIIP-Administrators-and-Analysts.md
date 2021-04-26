@@ -14,6 +14,10 @@ Create, search and manage access requests, operators and facilities.
 
 The GHG Regulator can add a new facility or organisation here by searching for an existing one or adding a new one. Note, however, that manually adding an organisation or facility via these pages has the potential to create duplicate and SWRS-orphaned organisations and facilities in the data.
 
+#### Form Configuration
+
+In this section you can edit the available options on the forms regarding NAICS codes, allowed products and mandatory products. 
+
 #### User Management
 
 You can view all user information here including their name, occupation, and contact details.
