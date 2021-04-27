@@ -61,8 +61,8 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * selecting a product or service 
   * products that have been added may be removed
   * search or scroll dropdown to select Product or Service
-  * products are listed alphabetically
-  * only products associated with selected NAICS code are shown
+  * products are listed alphabetically in the dropdown
+  * only products associated with selected NAICS code are shown in the dropdown
 - [ ] Summary tab:
   * if validation errors still present, "Override and Justify" interface is presented
     - submission for certification is blocked until either a justification is completed, or error fixed
