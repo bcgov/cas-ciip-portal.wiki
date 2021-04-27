@@ -211,7 +211,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
   * search list by various factors (+ clear search/filter results):
     - product
     - settings
-    - modified (d/m/y)
+    - modified (y/m/d)
     - benchmark
     - eligibility threshold
     - allocation of emissions
@@ -277,6 +277,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
   * modal dialog should appear, showing the specific NAICS code to delete
   * Confirm delete
   * Cancel
+- [ ] NAICS codes cannot be edited. To change a NAICS code's data, that code should be deleted & recreated.
 
 
 ### Adding Allowable Products by Industry (NAICS)
