@@ -114,11 +114,11 @@ The CIIP application is a multi-tab form that is made of five different sections
 
 ![ciip-application-tabs](images/ciip-application-tabs.png)
 
-Each page provides a:
+Each page provides a link at the top right gives the applicant a means add a comment in case there are any issues preventing the reporter from filling in accurate information:
 
-![add-a-comment](https://user-images.githubusercontent.com/18739261/116454768-32809800-a815-11eb-9c35-840591b9819e.gif)
+![animation for adding a comment](https://user-images.githubusercontent.com/18739261/116454768-32809800-a815-11eb-9c35-840591b9819e.gif)
 
-link at the top right gives the applicant a means add a comment in case there are any issues preventing the reporter from filling in accurate information. The comment box gives an opportunity to detail the issue, which the Climate Action Secretariat may follow up for further clarification.
+The comment box gives an opportunity to detail the issue, which the Climate Action Secretariat may follow up for further clarification.
 
 At the bottom of each screen you will find a Continue and/or Back button, but you can freely move between sections as needed, namely:
 
