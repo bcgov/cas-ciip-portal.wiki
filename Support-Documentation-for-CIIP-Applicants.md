@@ -114,6 +114,8 @@ The CIIP application is a multi-tab form that is made of five different sections
 
 ![ciip-application-tabs](images/ciip-application-tabs.png)
 
+##### Add a Comment
+
 Each page provides a button at the top right, 'Add a comment' which gives the applicant a means to note any issues which prevented the reporter from filling in accurate information:
 
 ![animation for adding a comment](https://user-images.githubusercontent.com/18739261/116454768-32809800-a815-11eb-9c35-840591b9819e.gif)
