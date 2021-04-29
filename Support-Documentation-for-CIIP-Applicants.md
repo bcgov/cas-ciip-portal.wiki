@@ -94,7 +94,7 @@ Once admitted into the application, you'll be first asked to verify some of your
 
 Next, on your Dashboard, request access to apply for the CIIP on behalf of a Reporting Operation. The CIIP team will verify and approve your request as appriopriate.
 
-![request-access](images/request-access.png)
+![request-access](https://user-images.githubusercontent.com/18739261/116624647-26700580-a8fd-11eb-89b5-695ffffe21b5.gif)
 
  If approved, you can click on 'View Facilities' button to see its details and apply for CIIP for a given facility.
 
