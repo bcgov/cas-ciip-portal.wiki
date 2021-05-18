@@ -132,4 +132,4 @@ At the bottom of each screen you will find a Continue and/or Back button, but yo
 
 ![tab-navigation-example](https://user-images.githubusercontent.com/18739261/116625031-d3e31900-a8fd-11eb-8c5e-a9d59834a359.gif)
 
-   Once all errors have been corrected, you can submit the application and include any comments necessary. At any time you can [contact CAS](mailto:ghgregulator@gov.bc.ca) for assistance.
+The web application will highlight any form errors to clearly indicate problematic entries. Once all errors have been corrected, you can submit the application and include any comments necessary. At any time you can [contact CAS](mailto:ghgregulator@gov.bc.ca) for assistance.
