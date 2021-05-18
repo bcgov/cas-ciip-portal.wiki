@@ -98,7 +98,7 @@ Next, on your Dashboard, request access to apply for the CIIP on behalf of a Rep
 
 If approved, you can click on 'View Facilities' button to see its details and apply for CIIP for a given facility. The step guide shown below corresponds to the Application Status column of the Facility table.
 
-<img alt="Facility CIIP steps" https://user-images.githubusercontent.com/18739261/118727488-ae07b080-b7e7-11eb-8cd1-e5a0950c5fa0.png " width=650 />
+<img alt="Facility CIIP steps" src="https://user-images.githubusercontent.com/18739261/118727488-ae07b080-b7e7-11eb-8cd1-e5a0950c5fa0.png" width=650 />
 
 
 
