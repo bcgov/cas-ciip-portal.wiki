@@ -106,7 +106,7 @@ As noted at the top of this document, there is an auto-save feature always activ
 
 As various roles associated with an organization can access the same form, and as information entered is saved on a regular basis, multiple people can work on the form concurrently. Changes made to the form during shared access are reflected respectively for each user, allowing for a rapid and collaborative workflow.
 
-
+Once a facility's NAICS code is verified by the user, only relevant products and fuels for each sector are available to select from.
 
 #### Multi-Tab Form
 
