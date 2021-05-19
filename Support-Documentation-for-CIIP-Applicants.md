@@ -126,10 +126,10 @@ These comments are viewable to the Analyst and the Climate Action Secretariat ma
 
 At the bottom of each screen you will find a Continue and/or Back button, but you can freely move between sections as needed, namely:
 
-1. **Administration Data** - All fields in this form are required before you can submit the form for review.
-2. **Emission** - Details on various emission processes are provided for calculating the tonnes of CO<sub>2</sub>e.
-3. **Fuel** - Add a new fuel or remove an existing one for your facility. Pay special attention to units to ensure accuracy. All fields in this form are required.
-4. **Production** - Add a new product or service, or remove an existing one from your facility.
+1. **Administrative Data** - All fields in this form are required before you can submit the form for review.
+2. **SWRS Onsite Emissions** - Details on various emission processes are provided for calculating the tonnes of CO<sub>2</sub>e.
+3. **Fuels** - Add a new fuel or remove an existing one for your facility. Pay special attention to units to ensure accuracy. All fields in this form are required.
+4. **Production and Emissions Allocation** - Add a new product or service, or remove an existing one from your facility.
 5. **Summary** - This page will display any errors that must be fixed before submission.
 
 ![tab-navigation-example](https://user-images.githubusercontent.com/18739261/116625031-d3e31900-a8fd-11eb-8c5e-a9d59834a359.gif)
