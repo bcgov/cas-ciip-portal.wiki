@@ -114,7 +114,7 @@ Once a facility's NAICS code is verified by the user, only relevant products and
 
 The CIIP application is a multi-tab form that is made of five different sections.
 
-![ciip-application-tabs](images/ciip-application-tabs.png)
+![ciip-application-tabs-2](https://user-images.githubusercontent.com/18739261/119034961-e3d1a400-b963-11eb-8ba7-1645dd4860a4.png)
 
 ##### Add a Comment
 
