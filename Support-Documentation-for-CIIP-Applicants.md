@@ -132,7 +132,7 @@ At the bottom of each screen you will find a Continue and/or Back button, but yo
 4. **Production and Emissions Allocation** - Add a new product or service, or remove an existing one from your facility.
 5. **Summary** - This page will display any errors that must be fixed before submission.
 
-![tab-navigation-example](https://user-images.githubusercontent.com/18739261/116625031-d3e31900-a8fd-11eb-8c5e-a9d59834a359.gif)
+![tab-navigation-example-2](https://user-images.githubusercontent.com/18739261/119035164-1f6c6e00-b964-11eb-8cc8-8606735dd3d0.gif)
 
 The web application will highlight any form errors to clearly indicate problematic entries. Once all errors have been corrected, you can submit the application and include any comments necessary. At any time you can [contact CAS](mailto:ghgregulator@gov.bc.ca) for assistance.
 
