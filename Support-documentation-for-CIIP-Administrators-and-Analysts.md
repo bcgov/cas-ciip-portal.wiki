@@ -60,7 +60,11 @@ This list is a reference for past and future (up to two years) reporting periods
 
 ### The Application Review Page
 
-This page summarizes the application to date, listing the four respective sections, Administrative Data, Emission, Fuel, and Production data, along with any comments added for Administrative review. When the details have been reviewed to satisfaction, it's advisable to mark this stage as complete. 
+This page summarizes the application to date, listing the four respective sections, Administrative Data, Emission, Fuel, and Production data, along with any comments added for Administrative review. The commenting section can by viewed by clicking on the 'Open application review' link as illustrated below.
+
+![review-a-comment](https://user-images.githubusercontent.com/18739261/116157497-efea7e80-a6a1-11eb-80df-d2412557f53f.jpg)
+
+When the details have been reviewed to satisfaction, it's advisable to mark this stage as complete. 
 
 By clicking on 'Open Technical Review', comments left by the Operation Representative will be visible and add additional comments can be left them to review with an option for internal viewing only. Finally, by marking the final checkbox, 'Make a decision or request changes' the status of the application can be set. 
 
