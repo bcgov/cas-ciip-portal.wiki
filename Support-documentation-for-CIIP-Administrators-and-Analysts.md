@@ -64,4 +64,4 @@ This page summarizes the application to date, listing the four respective sectio
 
 Next, click on 'Open Technical Review' to see any comments left by the Operation Representative and add additional comments as needed for them to review with an option for internal viewing only. Finally, mark the final checkbox, 'Make a decision or request changes' to set the status of the application. 
 
-<img alt="Administrator Review page" src="https://user-images.githubusercontent.com/18739261/118702076-51959880-b7c9-11eb-9ba0-508c11bd5a22.png" width=650/>
+![summary-page-comments](https://user-images.githubusercontent.com/18739261/119735528-5396d180-be31-11eb-94a8-cdced678b435.png)
