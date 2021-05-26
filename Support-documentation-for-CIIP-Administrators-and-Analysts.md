@@ -28,9 +28,7 @@ To grant or revoke access to an IDIR user, a Keycloak Realm administrator must f
 
 ![add-a-comment](https://user-images.githubusercontent.com/18739261/116136160-cd973780-a686-11eb-8421-5400176cad78.png)
 
-On the application tabs, Administrative Data, SWRS Onsite Emissions, Fuels, and Production and Emissions Allocation the link 'Add a comment' is used by the applicants to report an issue. These issues can be viewed by clicking on the 'Open application review' link as illustrated below.
-
-![review-a-comment](https://user-images.githubusercontent.com/18739261/116157497-efea7e80-a6a1-11eb-80df-d2412557f53f.jpg)
+On the application tabs, Administrative Data, SWRS Onsite Emissions, Fuels, and Production and Emissions Allocation the link 'Add a comment' is used by the applicants to report an issue. These issues can be viewed on the Summary page listed along with their corresponding entries (such as a type of fuel, or emission, etc) and will be visible to analyst reviewing your application.
 
 #### Reporting a Problem
 
