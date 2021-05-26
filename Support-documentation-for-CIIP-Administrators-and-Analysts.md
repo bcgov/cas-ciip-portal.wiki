@@ -62,6 +62,6 @@ This list is a reference for past and future (up to two years) reporting periods
 
 This page summarizes the application to date, listing the four respective sections, Administrative Data, Emission, Fuel, and Production data, along with any comments added for Administrative review. When the details have been reviewed to satisfaction, it's advisable to mark this stage as complete. 
 
-Next, click on 'Open Technical Review' to see any comments left by the Operation Representative and add additional comments as needed for them to review with an option for internal viewing only. Finally, mark the final checkbox, 'Make a decision or request changes' to set the status of the application. 
+By clicking on 'Open Technical Review', comments left by the Operation Representative will be visible and add additional comments can be left them to review with an option for internal viewing only. Finally, by marking the final checkbox, 'Make a decision or request changes' the status of the application can be set. 
 
 ![summary-page-comments](https://user-images.githubusercontent.com/18739261/119735528-5396d180-be31-11eb-94a8-cdced678b435.png)
