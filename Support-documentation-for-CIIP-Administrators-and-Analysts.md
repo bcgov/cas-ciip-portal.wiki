@@ -50,10 +50,6 @@ Access, create and edit each product for your facilities from this area. On the 
 
 Greenhouse gas (GHG) emissions benchmarks include items such as the start end end reporting years, eligibility thresholds and the incentive multipliers needed to calculate emissions accurately. On the product table, the benchmarks are accessible via the dial icon under the Settings column as shown above. 
 
-##### Linked Products
-
-The use of a product may invariably involve the use of another product. In order to report on the emissions of these, it is advisable to link them to ensure related items are fully accountable. Further instructions for how to create or edit these associations are displayed on the pop-up page 'Product Associations', found by clicking the link as illustrated above.
-
 ##### Reporting Periods
 
 This list is a reference for past and future (up to two years) reporting periods and may be editable depending on your role and permissions.
