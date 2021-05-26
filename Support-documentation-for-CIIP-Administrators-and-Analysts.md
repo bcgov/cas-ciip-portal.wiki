@@ -66,6 +66,8 @@ This page summarizes the application to date, listing the four respective sectio
 
 When the details have been reviewed to satisfaction, it's advisable to mark this stage as complete. 
 
-By clicking on 'Open Technical Review', comments left by the Operation Representative will be visible and add additional comments can be left them to review with an option for internal viewing only. Finally, by marking the final checkbox, 'Make a decision or request changes' the status of the application can be set. 
+By clicking on 'Open Technical Review', comments left by the Operation Representative will be visible and add additional comments can be left them to review with an option for internal viewing only. Finally, by marking the final checkbox, 'Make a decision or request changes' the status of the application can be set.
+
+The example below shows an example of a completed application, along with comments or failed validation checks. 
 
 ![summary-page-comments](https://user-images.githubusercontent.com/18739261/119735528-5396d180-be31-11eb-94a8-cdced678b435.png)
