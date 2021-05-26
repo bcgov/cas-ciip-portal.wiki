@@ -24,11 +24,13 @@ You can view all user information here including their name, occupation, and con
 
 To grant or revoke access to an IDIR user, a Keycloak Realm administrator must first log in to the Keycloak administration console to make those adjustments.
 
-#### Add a Comment
+#### Application Review and Comments
 
-![add-a-comment](https://user-images.githubusercontent.com/18739261/116136160-cd973780-a686-11eb-8421-5400176cad78.png)
+The Summary page gives an Admin or Analyst an opportunity to comment, approve/reject an application. By clicking on the 'Open application review' box, the sidebar will open up allowing space for adding and reviewing comments, as illustrated below.
 
-On the application tabs, Administrative Data, SWRS Onsite Emissions, Fuels, and Production and Emissions Allocation the link 'Add a comment' is used by the applicants to report an issue. These issues can be viewed on the Summary page listed along with their corresponding entries (such as a type of fuel, or emission, etc) and will be visible to analyst reviewing your application.
+![review-a-comment](https://user-images.githubusercontent.com/18739261/116157497-efea7e80-a6a1-11eb-80df-d2412557f53f.jpg)
+
+As indicated, General comments will be visible to the applicant to address or reply to their comments. Internal comments will only be available to an Admins or Analysts involved in the application.
 
 #### Reporting a Problem
 
