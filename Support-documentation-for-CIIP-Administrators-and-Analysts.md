@@ -32,12 +32,6 @@ The Summary page gives an Admin or Analyst an opportunity to comment, approve/re
 
 As indicated, General comments will be visible to the applicant to address or reply to their comments. Internal comments will only be available to an Admins or Analysts involved in the application.
 
-#### Reporting a Problem
-
-![report-a-problem](https://user-images.githubusercontent.com/18739261/116158209-1a890700-a6a3-11eb-8f3f-a305aa83945b.jpg)
-
-At the bottom right of each screen, there is a pop-out menu for either reporting a problem to the development team by emailing GGIRCS@gov.bc.ca or where you can consult documentation for using the application.
-
 #### Program and Data Management
 
 ##### Data Insights
