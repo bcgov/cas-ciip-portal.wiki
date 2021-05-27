@@ -117,9 +117,19 @@ Once a facility's NAICS code is verified by the user, only relevant products and
 
 #### Multi-Tab Form
 
-The CIIP application is a multi-tab form that is made of five different sections.
+The CIIP application is a multi-tab form that is made of five different sections:
 
-![ciip-application-tabs-2](https://user-images.githubusercontent.com/18739261/119034961-e3d1a400-b963-11eb-8ba7-1645dd4860a4.png)
+1. **Administrative Data** - All fields in this form are required before you can submit the form for review.
+2. **SWRS Onsite Emissions** - Details on various emission processes are provided for calculating the tonnes of CO<sub>2</sub>e.
+3. **Fuels** - Add a new fuel or remove an existing one for your facility. Pay special attention to units to ensure accuracy. All fields in this form are required.
+4. **Production and Emissions Allocation** - Add a new product or service, or remove an existing one from your facility.
+5. **Summary** - This page will display any errors that must be fixed before submission.
+
+At the bottom of each screen you will find a Continue and/or Back button, but you alternatively freely move between sections as needed:
+
+![tab-navigation-example-2](https://user-images.githubusercontent.com/18739261/119035164-1f6c6e00-b964-11eb-8cc8-8606735dd3d0.gif)
+
+As you enter information into the various fields, the web application will highlight any form errors to clearly indicate problematic entries. Once all errors have been corrected, you can submit the application and include any comments necessary. At any time you can [contact CAS](mailto:ghgregulator@gov.bc.ca) for assistance.
 
 ##### Add a Comment
 
@@ -128,18 +138,6 @@ Each page provides a button at the top right, 'Add a comment' which gives the ap
 ![animation for adding a comment](https://user-images.githubusercontent.com/18739261/116454768-32809800-a815-11eb-9c35-840591b9819e.gif)
 
 These comments are viewable to the Analyst and the Climate Action Secretariat may follow up with the reporter for further clarification.
-
-At the bottom of each screen you will find a Continue and/or Back button, but you can freely move between sections as needed, namely:
-
-1. **Administrative Data** - All fields in this form are required before you can submit the form for review.
-2. **SWRS Onsite Emissions** - Details on various emission processes are provided for calculating the tonnes of CO<sub>2</sub>e.
-3. **Fuels** - Add a new fuel or remove an existing one for your facility. Pay special attention to units to ensure accuracy. All fields in this form are required.
-4. **Production and Emissions Allocation** - Add a new product or service, or remove an existing one from your facility.
-5. **Summary** - This page will display any errors that must be fixed before submission.
-
-![tab-navigation-example-2](https://user-images.githubusercontent.com/18739261/119035164-1f6c6e00-b964-11eb-8cc8-8606735dd3d0.gif)
-
-The web application will highlight any form errors to clearly indicate problematic entries. Once all errors have been corrected, you can submit the application and include any comments necessary. At any time you can [contact CAS](mailto:ghgregulator@gov.bc.ca) for assistance.
 
 #### Reporting a Problem
 
