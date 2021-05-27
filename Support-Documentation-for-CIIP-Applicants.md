@@ -103,7 +103,7 @@ If approved, you can click on 'View Facilities' button to see its details and ap
 
 Once you have access to view an operation's facilities, you will see a step guide at the top of the page which corresponds to the Application Status column shown in the table as shown below.
 
-<img alt="Facility CIIP steps" src="https://user-images.githubusercontent.com/18739261/118727488-ae07b080-b7e7-11eb-8cd1-e5a0950c5fa0.png" />
+![application-status-relation](https://user-images.githubusercontent.com/18739261/119863623-9c509800-bece-11eb-96e1-e761305723c6.jpg)
 
 You can start (or resume) a CIIP Application by clicking on action button at the far right of each table row. 
 
