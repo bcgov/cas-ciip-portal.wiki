@@ -96,11 +96,16 @@ Next, on your Dashboard, request access to apply for the CIIP on behalf of a Rep
 
 ![request-access](https://user-images.githubusercontent.com/18739261/116624647-26700580-a8fd-11eb-89b5-695ffffe21b5.gif)
 
-If approved, you can click on 'View Facilities' button to see its details and apply for CIIP for a given facility. The step guide shown below corresponds to the Application Status column of the Facility table.
+If approved, you can click on 'View Facilities' button to see its details and apply for CIIP for a given facility. 
+
+
+### How to Start a CIIP Application for a Facility
+
+Once you have access to view an operation's facilities, you will see a step guide at the top of the page which corresponds to the Application Status column shown in the table as shown below.
 
 <img alt="Facility CIIP steps" src="https://user-images.githubusercontent.com/18739261/118727488-ae07b080-b7e7-11eb-8cd1-e5a0950c5fa0.png" />
 
-
+You can start (or resume) a CIIP Application by clicking on action button at the far right of each table row. 
 
 ### Filling in Form Data on the Application
 
