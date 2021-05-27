@@ -117,6 +117,8 @@ Once a facility's NAICS code is verified by the user, only relevant products and
 
 #### Multi-Tab Form
 
+![tab-navigation-example-2](https://user-images.githubusercontent.com/18739261/119035164-1f6c6e00-b964-11eb-8cc8-8606735dd3d0.gif)
+
 The CIIP application is a multi-tab form that is made of five different sections:
 
 1. **Administrative Data** - All fields in this form are required before you can submit the form for review.
@@ -125,9 +127,7 @@ The CIIP application is a multi-tab form that is made of five different sections
 4. **Production and Emissions Allocation** - Add a new product or service, or remove an existing one from your facility.
 5. **Summary** - This page will display any errors that must be fixed before submission.
 
-At the bottom of each screen you will find a Continue and/or Back button, but you alternatively freely move between sections as needed:
-
-![tab-navigation-example-2](https://user-images.githubusercontent.com/18739261/119035164-1f6c6e00-b964-11eb-8cc8-8606735dd3d0.gif)
+At the bottom of each screen you will find a Continue and/or Back button, but you alternatively freely move between sections as needed as illustrated above.
 
 As you enter information into the various fields, the web application will highlight any form errors to clearly indicate problematic entries. Once all errors have been corrected, you can submit the application and include any comments necessary. At any time you can [contact CAS](mailto:ghgregulator@gov.bc.ca) for assistance.
 
