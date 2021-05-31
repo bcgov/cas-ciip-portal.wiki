@@ -2,9 +2,9 @@
 
 These can be used as a checklist for manual QA, or to help qualify the surface area that may be affected by proposed changes. See the linked documentation for more details about the views referenced.
 
-## [Industry User](https://github.com/bcgov/cas-ciip-portal/wiki/all-views-inventory#industry-user)
+## [Industry User](./Inventory-of-all-application-views#industry-user)
 
-### [Viewing Operators on Dashboard:](https://github.com/bcgov/cas-ciip-portal/wiki/all-views-inventory#reporter-dash)
+### [Viewing Operators on Dashboard:](./Inventory-of-all-application-views#reporter-dash)
 - [ ] Request access to an operation
   * view status of access request
   * automated emails:
@@ -12,7 +12,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
     - received by reporter when access has been approved
 - [ ] "View Facilities" for an operation
 
-### [Viewing an Operator's Facilities:](https://github.com/bcgov/cas-ciip-portal/wiki/all-views-inventory#facilities)
+### [Viewing an Operator's Facilities:](./Inventory-of-all-application-views#facilities)
 - [ ] Use call to action buttons to view or start a CIIP application for an individual facility and reporting year:
   * Apply for CIIP for this facility
   * Resume CIIP application
@@ -32,16 +32,16 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * navigate through multiple pages of facilities results (for operations with many facilities)
 
 ### Starting a CIIP Application
-- [ ] Click “Apply for CIIP for this facility” on [facilities page](./all-views-inventory.md#facilities)
+- [ ] Click “Apply for CIIP for this facility” on [facilities page](./Inventory-of-all-application-views#facilities)
   * [view warning dialog if proceeding before their SWRS report has been imported]
     - Cancel
     - Begin Application Anyway
-- [ ] View the [new application disclaimer interstitial page](./all-views-inventory.md#new-application-disclaimer)
+- [ ] View the [new application disclaimer interstitial page](./Inventory-of-all-application-views#new-application-disclaimer)
   * Consent and Continue
     - automated email received by reporter
 
 
-### Completing the [CIIP Application](./all-views-inventory.md#application) (multi-page form)
+### Completing the [CIIP Application](./Inventory-of-all-application-views#application) (multi-page form)
 - [ ] Administration tab:
   * typing results in feedback (top right of form) that input has been saved / is saving
   * input validation with relevant error messages shown on clicking "Save and Continue"
@@ -97,9 +97,9 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * if set to "no":
     - the reporter may report _[Generated electricity | Sold electricity | Generated heat | Sold heat]_ or not without any impact on warning messages or incentive calculations
 
-## [Analyst](./all-views-inventory.md#analyst-role)
+## [Analyst](./Inventory-of-all-application-views#analyst-role)
 
-### [Viewing Analyst Dashboard:](./all-views-inventory.md#analyst-dashboard-analyst)
+### [Viewing Analyst Dashboard:](./Inventory-of-all-application-views#analyst-dashboard-analyst)
 - Program Administration
   * Submitted applications
   * Data Insights (Metabase)
@@ -114,7 +114,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
     - email ggircs@gov.bc.ca
     - view help documentation
 
-### [Viewing list of Submitted applications](./all-views-inventory.md#applications-admin-page-analystapplications)
+### [Viewing list of Submitted applications](./Inventory-of-all-application-views#applications-admin-page-analystapplications)
 - [ ] Click “Program Administration > Submitted Applications” on the dash
 - [ ] Interacting with the list of applications
   * sort list by column attributes
@@ -127,11 +127,11 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
     - status
   * navigate through multiple pages of applications results
 
-### [Reviewing Submitted applications](./all-views-inventory.md#application-review-page-analystapplication-review)
+### [Reviewing Submitted applications](./Inventory-of-all-application-views#application-review-page-analystapplication-review)
 - [ ] Use button to view an individual CIIP application:
   * View application
 
-### [Reviewing Access Requests](./all-views-inventory#organisation-access-requests-page-analystorganisation-requests)
+### [Reviewing Access Requests](./Inventory-of-all-application-views#organisation-access-requests-page-analystorganisation-requests)
 - [ ] Click “Reporting Operations > Access Requests” on the dash
 - [ ] Interacting with the list of access requests
   * sort list by column attributes
@@ -149,7 +149,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * Approved status will show a Reject button 
   * Rejected status will show a Reset button
   
-### [Adding an operator](./all-views-inventory.md#add-organisation-page-analystadd-organisation)
+### [Adding an operator](./Inventory-of-all-application-views#add-organisation-page-analystadd-organisation)
 - [ ] Click “Reporting Operations > Operators” on the dash
 - [ ] Search for an operator:
   * Click “Find Operator” and search or scroll dropdown to select operator
@@ -165,7 +165,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
    - Save
    - Close
 
-### [Adding a facility](./all-views-inventory.md#add-facility-page-analystadd-facility)
+### [Adding a facility](./Inventory-of-all-application-views#add-facility-page-analystadd-facility)
 - [ ] Click “Reporting Operations > Facilities” on the dash
 - [ ] Search for a facility:
   * Click “Find Facility” and search or scroll dropdown to select facility
@@ -183,9 +183,9 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
    - Close
 
 
-## [Administrator](./all-views-inventory.md#admin-1)
+## [Administrator](./Inventory-of-all-application-views#admin-1)
 
-### [Viewing Admin Dashboard:](./all-views-inventory.md#admin-dashboard-admin)
+### [Viewing Admin Dashboard:](./Inventory-of-all-application-views#admin-dashboard-admin)
 - Program Administration
   * Review Submitted applications
   * Review Data Insights (Metabase)
@@ -204,7 +204,7 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
     - Opens email to ggircs@gov.bc.ca
 
 Complete all of the user flows listed for Analysts [include a link to that doc section], plus the following:
-### [Managing Products and Benchmarks](./all-views-inventory.md#products-and-benchmarks-admin-page-adminproducts-benchmarks)
+### [Managing Products and Benchmarks](./Inventory-of-all-application-views#products-and-benchmarks-admin-page-adminproducts-benchmarks)
 - [ ] Click “Program Administration > Products and Benchmarks” on the dash
 - [ ] Interacting with the list of products and benchmarks
   * sort list by column attributes
@@ -256,7 +256,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
          - yellow message will appear indicating required products to add
          - yellow messages should disappear once required products are added  
 
-### [Reporting Periods](./all-views-inventory.md#reporting-periods-admin-page-adminreporting-years)
+### [Reporting Periods](./Inventory-of-all-application-views#reporting-periods-admin-page-adminreporting-years)
 - [ ] Click “Program Administration > Reporting Periods” on the dash
 - [ ] Interacting with the list of Reporting periods
   * Edit button to edit the reporting period
@@ -295,22 +295,22 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
 - [ ] "Manage Products" link navigates to the Manage Products and Benchmarks page
 - [ ] Resuming an application as a reporter shows the product/NAICS configuration as [per these points](#completing-the-ciip-application-multi-page-form)
 
-## [All user roles](./all-views-inventory.md#all-user-roles-logged-in-1)
+## [All user roles](./Inventory-of-all-application-views#all-user-roles-logged-in-1)
 
-### [User Profile:](./all-views-inventory.md#user-profile)
+### [User Profile:](./Inventory-of-all-application-views#user-profile)
 - [ ] View user account details
 - [ ] Edit user account details
 
-### [Registration ](https://github.com/bcgov/cas-ciip-portal/blob/develop/docs/all-views-inventory.md#all-user-roles-logged-in-1)
+### [Registration ](./Inventory-of-all-application-views#all-user-roles-logged-in-1)
 - [ ] View user account details
 - [ ] Edit user account details
 
 ## [Guest/Public](./all-views-inventory.md#guest-role)
 
-### [Visiting Public Pages, including homepage:](./all-views-inventory.md#guest-role)
+### [Visiting Public Pages, including homepage:](./Inventory-of-all-application-views#guest-role)
 - [ ] View static content 
   * homepage
-  * every view listed directly under `pages/` and `pages/resources`; or see [docs](./all-views-inventory.md#guest-role) to discover.
+  * every view listed directly under `pages/` and `pages/resources`; or see [docs](./Inventory-of-all-application-views#guest-role) to discover.
 - [ ] Register or Sign in
   * automated email received by reporter on signup
 - [ ] Log in as an analyst/admin
@@ -320,7 +320,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
   * Log in with username and password
 
 
-### [Registration:](./all-views-inventory.md#registration)
+### [Registration:](./Inventory-of-all-application-views#registration)
 - [ ] Enter user profile information and submit
 
 
