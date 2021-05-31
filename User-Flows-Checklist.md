@@ -305,7 +305,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
 - [ ] View user account details
 - [ ] Edit user account details
 
-## [Guest/Public](./all-views-inventory.md#guest-role)
+## [Guest/Public](./Inventory-of-all-application-views#guest-role)
 
 ### [Visiting Public Pages, including homepage:](./Inventory-of-all-application-views#guest-role)
 - [ ] View static content 
