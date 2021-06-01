@@ -32,7 +32,7 @@ Granting or revoking access to an IDIR user must be done in the [Single Sign-On 
 
 The list of submitted applications can be navigated by filtering and sorting by attributes like ID, operator, facility name, reporting year, date and status.
 
-The application review page allows analysts to review, comment, and make a decision or request changes to a submitted application. Review progress and internal commenting facilitates collaborative team review of applications, and automated validation checks proactively direct reviewers' attention to potential items of concern.
+The application review page allows analysts to review, comment, and make a decision or request changes to a submitted application. Review progress and internal commenting facilitates collaborative team review of applications, and automated validation checks proactively direct reviewers' attention to potential items of concern. [[more information here]](./CIIP-Analyst-application-review-guide)
 
 ##### Data Insights
 
