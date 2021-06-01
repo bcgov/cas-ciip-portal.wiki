@@ -1,69 +1,53 @@
 ### The CIIP Dashboard
 
-The Dashboard is a central overview page giving access to all the main tools the business will need to manage their application details. (Note: Depending on your permission level, some of the tools may or may not be visible.)
+The Dashboard is a central overview page with navigation to all features needed to manage the CIIP web application. Note that some features available only to administrators are not visible in the analyst dashboard.
 
-<img alt="Administrator Dashboard" src="https://user-images.githubusercontent.com/18739261/116160261-9173cf00-a6a6-11eb-8322-5693a07e517b.jpg" width=650/>
+<div align="center">
+  <img width="800" alt="Administrator Dashboard" src="https://user-images.githubusercontent.com/5522075/120377288-cb517a00-c2d1-11eb-988f-918f020df27b.png">
+</div>
 
 #### Program Administration
 
 Review applications, access [data insights](#data-insights), and manage program-specific settings like products, benchmarks and reporting periods.
 
-##### Reporting Operations
+#### Reporting Operations
 
 Create, search and manage access requests, operations and facilities.
 
-The GHG Regulator can add a new facility or operation here by searching for an existing one or adding a new one. Note, however, that manually adding an operation or facility via these pages has the potential to create duplicate and SWRS-orphaned operations and facilities in the data.
+Add a new facility or operation here by searching for an existing one or adding a new one. Note, however, that manually adding an operation or facility via these pages has the potential to create duplicate and SWRS-orphaned operations and facilities in the data.
 
 #### Form Configuration
 
-In this section you can edit the available options on the forms regarding NAICS codes, allowed products and mandatory products. 
+In this section you can edit the form options available to applicants regarding NAICS codes, allowed products and mandatory products.
 
-#### User Management
+#### Users List
 
-You can view all user information here including their name, occupation, and contact details.
+You can view all users' information here including their name, occupation, and contact details.
 
-To grant or revoke access to an IDIR user, a Keycloak Realm administrator must first log in to the Keycloak administration console to make those adjustments.
+Granting or revoking access to an IDIR user must be done in the [Single Sign-On (SSO) administration console](https://oidc.gov.bc.ca/auth/admin/pisrwwhx/console/index.html), aka. Keycloak, by someone who has been granted the Keycloak "Realm administrator" privilege. This privilege is separate from the CIIP administrator privilege.
 
-#### Application Review and Comments
+#### Program Administration
 
-The Summary page gives an Admin or Analyst an opportunity to comment, approve/reject an application. By clicking on the 'Open application review' box, the sidebar will open up allowing space for adding and reviewing comments, as illustrated below.
+#### Submitted Applications
 
-![review-a-comment](https://user-images.githubusercontent.com/18739261/116157497-efea7e80-a6a1-11eb-80df-d2412557f53f.jpg)
+The list of submitted applications can be navigated by filtering and sorting by attributes like ID, operator, facility name, reporting year, date and status.
 
-As indicated, General comments will be visible to the applicant to address or reply to their comments. Internal comments will only be available to an Admins or Analysts involved in the application.
-
-#### Program and Data Management
+The application review page allows analysts to review, comment, and make a decision or request changes to a submitted application. Review progress and internal commenting facilitates collaborative team review of applications, and automated validation checks proactively direct reviewers' attention to potential items of concern.
 
 ##### Data Insights
 
-A visual data table of metrics provided by [Metabase](https://www.metabase.com/) is available to internal BC Government users, which can allow for easy access to see, for example, which products are emitting the highest emissions of a certain type. Clicking this link will take you to an external but secure site to access the BC Government's managed instance of Metabase.
+The business intelligence tool [Metabase](https://www.metabase.com/) is available to internal BC Government users, providing decision support to answer data-driven questions such as, for example, which industrial products confer the highest emissions of a certain type. Clicking this link will take you to an external but secure site to access [CAS' managed instance of Metabase](https://cas-metabase.nrs.gov.bc.ca). Get started with the Metabase user guide [available here](https://www.metabase.com/docs/latest/users-guide/start.html).
 
 ![metabase-example](images/metabase-example.png)
 
-##### Product Details
+##### Products and Benchmarks
 
-Access, create and edit each product for your facilities from this area. On the product table, clicking the dial icon under the Settings column gives access for viewing and editing products (plus other actions listed below).
+View, create and edit each product that facilities can report for the current reporting period. Clicking the Settings icon enables viewing and editing the product details and benchmarks.
+
+Greenhouse gas (GHG) emissions benchmarks include items such as the associated reporting years, eligibility thresholds and the incentive multipliers needed to make accurate calculations. In the products table, the benchmarks are accessible via the Settings icon as pictured.
 
 ![product-link-benchmark-editing](https://user-images.githubusercontent.com/18739261/116159373-f8908400-a6a4-11eb-9fbd-a81b80fadd5d.jpg)
 
-##### Benchmarks
-
-Greenhouse gas (GHG) emissions benchmarks include items such as the start end end reporting years, eligibility thresholds and the incentive multipliers needed to calculate emissions accurately. On the product table, the benchmarks are accessible via the dial icon under the Settings column as shown above. 
-
 ##### Reporting Periods
 
-This list is a reference for past and future (up to two years) reporting periods and may be editable depending on your role and permissions.
-
-### The Application Review Page
-
-This page summarizes the application to date, listing the four respective sections, Administrative Data, Emission, Fuel, and Production data, along with any comments added for Administrative review. The commenting section can by viewed by clicking on the 'Open application review' link as illustrated below.
-
-![review-a-comment](https://user-images.githubusercontent.com/18739261/116157497-efea7e80-a6a1-11eb-80df-d2412557f53f.jpg)
-
-When the details have been reviewed to satisfaction, it's advisable to mark this stage as complete. 
-
-By clicking on 'Open Technical Review', comments left by the Operation Representative will be visible and add additional comments can be left them to review with an option for internal viewing only. Finally, by marking the final checkbox, 'Make a decision or request changes' the status of the application can be set.
-
-The example below shows an example of a completed application, along with comments or failed validation checks. 
-
-![summary-page-comments](https://user-images.githubusercontent.com/18739261/119735528-5396d180-be31-11eb-94a8-cdced678b435.png)
+Administrators can create a new reporting period, view past reporting periods, and edit the dates for the currently open reporting period here.
