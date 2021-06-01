@@ -10,9 +10,9 @@ Review applications, access [data insights](#data-insights), and manage program-
 
 ##### Reporting Operations
 
-Create, search and manage access requests, operators and facilities.
+Create, search and manage access requests, operations and facilities.
 
-The GHG Regulator can add a new facility or organisation here by searching for an existing one or adding a new one. Note, however, that manually adding an organisation or facility via these pages has the potential to create duplicate and SWRS-orphaned organisations and facilities in the data.
+The GHG Regulator can add a new facility or operation here by searching for an existing one or adding a new one. Note, however, that manually adding an operation or facility via these pages has the potential to create duplicate and SWRS-orphaned operations and facilities in the data.
 
 #### Form Configuration
 
