@@ -1,5 +1,5 @@
-* Inventory of all application views
-* Support documentation for CIIP Administrators and Analysts
-  * Guide to Application Review for CIIP Analysts
-* Support Documentation for CIIP Applicants
-* User Flows Checklist
+* [Inventory of all application views](https://github.com/bcgov/cas-ciip-portal/wiki/Inventory-of-all-application-views)
+* [Support documentation for CIIP Administrators and Analysts](https://github.com/bcgov/cas-ciip-portal/wiki/Support-documentation-for-CIIP-Administrators-and-Analysts)
+  * [Guide to Application Review for CIIP Analysts](https://github.com/bcgov/cas-ciip-portal/wiki/Guide-to-Application-Review-for-CIIP-Analysts)
+* [Support Documentation for CIIP Applicants](https://github.com/bcgov/cas-ciip-portal/wiki/Support-Documentation-for-CIIP-Applicants)
+* [User Flows Checklist](https://github.com/bcgov/cas-ciip-portal/wiki/User-Flows-Checklist)
