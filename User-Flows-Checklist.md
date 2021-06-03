@@ -64,9 +64,15 @@ These can be used as a checklist for manual QA, or to help qualify the surface a
   * products are listed alphabetically in the dropdown
   * only products associated with selected NAICS code are shown in the dropdown
 - [ ] Summary tab:
-  * if validation errors still present, "Override and Justify" interface is presented
+  * **Form input validation:** if form validation errors still present, "Override and Justify" interface is presented
     - submission for certification is blocked until either a justification is completed, or error fixed
     - click to expand textarea, type explanation, and Save/Edit/Delete
+  * **Application data validation:** if failed, a number of messages will appear in a warning box
+    - carbon-taxed fuels reported must match data from SWRS
+    - total emissions reported must match data from SWRS
+    - emissions reported must have a matching fuel reported in the same emission category
+    - all mandatory products for the application's NAICS code must have been reported
+    - at least one CIIP-eligible product must has been reported
   * shows all data entered in each form tab, under headings
   * form sections/headings are collapsible
   * includes text entered under "Add a comment" as "comments" for each section/emission/fuel
