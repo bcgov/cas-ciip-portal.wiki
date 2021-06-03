@@ -59,6 +59,12 @@ export default {
 };
 ```
 
+## Artifacts
+All artifacts used for the load testing can be found here:
+- [Dockerfile, shell scripts and k6 configuration templates](https://github.com/bcgov/cas-ciip-portal/tree/9f02d8f461104a960fb288feeadc9f131a790427/app/tests/perf)
+- [Helm templates](https://github.com/bcgov/cas-ciip-portal/tree/9f02d8f461104a960fb288feeadc9f131a790427/helm/cas-ciip-portal/templates/loadTesting)<br>
+  including [specific helm values](https://github.com/bcgov/cas-ciip-portal/blob/9f02d8f461104a960fb288feeadc9f131a790427/helm/cas-ciip-portal/values-load-testing.yaml)
+
 ## Data Collected
 We collected different metrics from the server and the database:
 - pg stat data <br>
