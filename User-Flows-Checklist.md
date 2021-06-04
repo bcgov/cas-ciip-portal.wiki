@@ -249,7 +249,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
       * Fields can be edited
       * Past benchmarks table. Blank if there aren't any past benchmarks
       * Save button to save edits and/or close window
-    - Linked products
+    - Linked products (**Obsolete**)
       * When selected, modal window with Product associations appears
         - type or search for product to link
         - click “+ Link Product” to add it as a product association. This linkage should be immediately saved.
@@ -284,6 +284,7 @@ Complete all of the user flows listed for Analysts [include a link to that doc s
   * Confirm delete
   * Cancel
 - [ ] NAICS codes cannot be edited. To change a NAICS code's data, that code should be deleted & recreated.
+- [ ] The added NAICS code is available for reporters to select, in the 'Administrative Data' tab
 
 
 ### Adding Allowable Products by Industry (NAICS)
