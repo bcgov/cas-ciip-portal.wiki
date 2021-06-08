@@ -14,7 +14,15 @@ The Dashboard is a central overview page with navigation to all features needed 
 
 Create, search and manage access requests, operations and facilities.
 
-Add a new facility or operation here by searching for an existing one or adding a new one. Note, however, that manually adding an operation or facility via these pages has the potential to create duplicate and SWRS-orphaned operations and facilities in the data.
+#### Access Requests
+
+Here you can manage users' access to apply for CIIP (or view and edit applications) on behalf of an industrial operation.
+
+Next to each request is the option to **Approve** or **Reject** the request. An access approval or rejection may be reversed at any time by clicking **Reset**. Users receive email notification when their access request has been approved; however they do not receive notification of rejection, or if their access has been reset.
+
+#### Operations and Facilities
+
+Add a new facility or operation by searching for an existing one or adding a new one. Note, however, that manually adding an operation or facility via these pages has the potential to create duplicate and SWRS-orphaned operations and facilities in the data.
 
 ### Form Configuration
 
