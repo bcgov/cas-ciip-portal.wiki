@@ -3,7 +3,7 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-# CleanBC Industrial Incentive Program (CIIP) - Information for applicants
+## CleanBC Industrial Incentive Program (CIIP) - Information for applicants
 
 This document is for users of the [CIIP Reporting Application](https://ciip.gov.bc.ca/ ) and summarizes information from a number of sources including:
 
@@ -13,7 +13,7 @@ This document is for users of the [CIIP Reporting Application](https://ciip.gov.
 
 
 
-## What is CIIP?
+### What is CIIP?
 
 'CIIP' stands for the CleanBC Industrial Incentive Program which supports emissions reductions and industrial competitiveness by providing incentives for cleaner industrial operations that meet a world-leading low-carbon emissions benchmark. The level of incentive payment is based on the performance of each industrial operation.
 
@@ -21,19 +21,19 @@ More information on the CIIP, including details on the items below, is available
 
 
 
-## Who is eligible?
+### Who is eligible?
 
 The CleanBC Industrial Incentive Program is open to businesses that emit more than 10,000 tonnes of carbon dioxide equivalent (CO<sub>2</sub>e) per year and/or those that report under the Greenhouse Gas Industrial Reporting and Control Act that have taken all reasonable measures to comply with the requirements under the Act. Additionally the business does not operate in a sector listed as being ineligible in the Sector Eligibility table listed on the [CleanBC Industrial Incentive Program webpage](https://www2.gov.bc.ca/gov/content?id=6F748A4DD83447C59B8B9361882FF9A3).
 
 
 
-## Who can submit the CIIP application?
+### Who can submit the CIIP application?
 
 The CleanBC Industrial Incentive Program application must be submitted by the **Operator of the Reporting Operation** or, if there is more than one Operator, the Designated Operator as defined by the Greenhouse Gas Industrial Reporting and Control Act and Greenhouse Gas Emission Reporting Regulation. Other representatives of the Reporting Operation may complete the application if authorization from the Operator is provided.
 
 
 
-## How to Apply to CIIP
+### How to Apply to CIIP
 
 Before applying, you must submit your GHG emission report through the [Single Window Reporting System](https://ec.ss.ec.gc.ca/en/cs). After that you can submit your CIIP application through the [online CIIP application](https://ciip.gov.bc.ca/). Key dates for these steps are listed on the [homepage](https://ciip.gov.bc.ca/).
 
@@ -58,7 +58,7 @@ For additional guidance materials on quantifying facility emissions and producti
      2. if subparagraph (i) does not apply, an individual who has been authorized in writing to act as the operation representative by the operator.
 
 
-# The CIIP Application
+## The CIIP Application
 
 As of July 16, 2020, the CIIP Reporting Application is available at https://ciip.gov.bc.ca/
 
@@ -84,7 +84,6 @@ There is a two step process for utilizing the CIIP Application at https://ciip.g
 2. **Log in** - From the 'Log in' button, enter your username and password. CAS users should use the IDIR to login.
 
 At the top of the screen of the CIIP homepage, click to complete these steps.
-
 
 
 
