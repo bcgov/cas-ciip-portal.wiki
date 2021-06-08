@@ -5,6 +5,7 @@ On this page, found through either the Dashboard or Allowed & Mandatory Products
 ![naics-codes-page](https://user-images.githubusercontent.com/18739261/121261203-4503dd80-c867-11eb-9b57-de94918d8391.png)
 
 
+
 ## Allowed and Mandatory Products
 
 Use this page to designate allowed and mandatory products for a particular NAICS code. First, click on the left-hand navigation to select an existing NAICS code. On the main section of the page, search for a product to associate with the code and optionally set as mandatory or not. Your selections are automatically saved as you work.
