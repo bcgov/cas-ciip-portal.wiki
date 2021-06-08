@@ -2,6 +2,7 @@
 
 On this page, found through either the Dashboard or Allowed & Mandatory Products pages, you can view, create, and delete information for various North American Industry Classification System (NAICS) codes including their associated CIIP Sectors and descriptions.
 
+![naics-codes-page](https://user-images.githubusercontent.com/18739261/121261203-4503dd80-c867-11eb-9b57-de94918d8391.png)
 
 
 ## Allowed and Mandatory Products
