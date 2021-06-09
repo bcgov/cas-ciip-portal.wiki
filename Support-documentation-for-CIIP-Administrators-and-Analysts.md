@@ -56,6 +56,8 @@ Greenhouse gas (GHG) emissions benchmarks include items such as the associated r
 
 ![product-link-benchmark-editing](https://user-images.githubusercontent.com/18739261/116159373-f8908400-a6a4-11eb-9fbd-a81b80fadd5d.jpg)
 
+Note this page is also accessible via the **Manage Products** link shown on the Allowed & Mandatory Products page.
+
 #### Reporting Periods
 
 Administrators can create a new reporting period, view past reporting periods, and edit the dates for the currently open reporting period here.
