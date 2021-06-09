@@ -10,4 +10,4 @@ On this page, found through either the Dashboard or Allowed & Mandatory Products
 
 Use this page to designate allowed and mandatory products for a particular NAICS code. First, click on the left-hand navigation to select an existing NAICS code. On the main section of the page, search for a product to associate with the code and optionally set as mandatory or not. Your selections are automatically saved as you work.
 
-![naics-products](https://user-images.githubusercontent.com/18739261/121260324-06b9ee80-c866-11eb-80fd-5519860fe1ac.gif)
+![naics-add-optional](https://user-images.githubusercontent.com/18739261/121390743-85fd0000-c902-11eb-86e1-918b921bb98f.gif)
