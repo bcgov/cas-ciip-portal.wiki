@@ -34,7 +34,7 @@ You can view all users' information here including their name, occupation, and c
 
 Granting or revoking access to an IDIR user must be done in the [Single Sign-On (SSO) administration console](https://oidc.gov.bc.ca/auth/admin/pisrwwhx/console/index.html), aka. Keycloak, by someone who has been granted the Keycloak "Realm administrator" privilege. This privilege is separate from the CIIP administrator privilege.
 
-### Program Administration
+## Program Administration
 
 ### Submitted Applications
 
