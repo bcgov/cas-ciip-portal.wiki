@@ -56,7 +56,7 @@ Greenhouse gas (GHG) emissions benchmarks include items such as the associated r
 
 ![product-link-benchmark-editing](https://user-images.githubusercontent.com/18739261/116159373-f8908400-a6a4-11eb-9fbd-a81b80fadd5d.jpg)
 
-Note this page is also accessible via the **Manage Products** link shown on the [Allowed & Mandatory Products](https://github.com/bcgov/cas-ciip-portal/wiki/NAICS-and-Product-Configuration) page.
+Note this page is also accessible via the **Manage Products** link shown on the [Allowed & Mandatory Products](./NAICS-and-Product-Configuration) page.
 
 #### Reporting Periods
 
